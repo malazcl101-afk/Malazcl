@@ -60,7 +60,7 @@
   .btn.alt:hover { background: #eae1d0; }
   footer { text-align: center; font-size: 13px; color: #777; margin-top: 28px; }
   footer .sig { font-family: Georgia, 'Times New Roman', serif; color: #2D4A33; font-size: 14px; }
-</style>
+.tabs{position:sticky;top:0;z-index:10;background:#F5EFE6;padding:10px 0 12px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.tab{background:#fff;color:#2D4A33;border:1px solid #2D4A33;border-radius:999px;padding:8px 14px;font-size:14px;font-weight:bold;cursor:pointer;font-family:Arial,Helvetica,sans-serif}.tab.active{background:#2D4A33;color:#F5EFE6}.cat-select{background:#fff;color:#2D4A33;border:1px solid #2D4A33;border-radius:999px;padding:8px 10px;font-size:14px;font-weight:bold;cursor:pointer}.wrap{max-width:980px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:4px}h2{grid-column:1/-1}.card{margin-bottom:0;display:flex;flex-direction:column}.card img{height:180px;object-fit:cover}.card.book img{max-height:180px}.card-body{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}.card h3{font-size:15px}.benefit{font-size:13px;flex:1}.btn{font-size:14px;padding:10px}@media(max-width:560px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.card img{height:130px}.card h3{font-size:14px}.tabs{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start;padding:10px 4px 12px}}</style>
 </head>
 <body>
 <div class="wrap">
@@ -70,11 +70,11 @@
     <h1>Harbor<span class="brand">Nest</span>Digital</h1>
     <p class="tagline">Pet care planners, medication logs &amp; apps for dogs and cats<br><em>Tend &amp; Tail Pet Care Range</em></p>
     <a class="shop-btn" href="https://harbornestdigital.etsy.com">🛒 Shop on Etsy</a>
-  </header>  <div class="card"><img src="featured-senior-dog.jpg" alt="Senior dog — Tend & Tail blog">   <div class="card-body">     <h3>Tend &amp; Tail Blog — Free Pet Care Guides &amp; Tips</h3>     <p class="benefit">Senior pet care, medication routines, diabetic and kidney care — practical guides for dog and cat parents.</p>     <div class="btns"><a class="btn" href="https://tendandtailpets.blogspot.com/">Read More</a></div>   </div> </div>
+  </header><nav class="tabs" aria-label="Categories"><button class="tab active" type="button" onclick="filterCat('all',this)">All</button><button class="tab" type="button" onclick="filterCat('apps',this)">Pet Care Apps</button><button class="tab" type="button" onclick="filterCat('printables',this)">Printables & Log Books</button><button class="tab" type="button" onclick="filterCat('books',this)">Books</button><button class="tab" type="button" onclick="filterCat('blog',this)">Blog</button><select class="cat-select" aria-label="Choose a category" onchange="filterCat(this.value)"><option value="all">All categories</option><option value="apps">Pet Care Apps</option><option value="printables">Printables & Log Books</option><option value="books">Books</option><option value="blog">Blog</option></select></nav><div class="grid">  <div class="card" data-category="blog"><img src="featured-senior-dog.jpg" alt="Senior dog — Tend & Tail blog">   <div class="card-body">     <h3>Tend &amp; Tail Blog — Free Pet Care Guides &amp; Tips</h3>     <p class="benefit">Senior pet care, medication routines, diabetic and kidney care — practical guides for dog and cat parents.</p>     <div class="btns"><a class="btn" href="https://tendandtailpets.blogspot.com/">Read More</a></div>   </div> </div>
 
   <h2>Pet Planners &amp; Apps</h2>
 
-  <div class="card">
+  <div class="card" data-category="printables">
     <img src="bundle.jpg" alt="Complete Pet Care Bundle — all planners and apps">
     <div class="card-body">
       <h3>Complete Pet Care Bundle <span class="price">· $47.99</span></h3>
@@ -83,7 +83,7 @@
     </div>
   </div>
 
-  <div class="card">
+  <div class="card" data-category="apps">
     <img src="app-pet-care.jpg" alt="Pet Care and Medication Tracker App">
     <div class="card-body">
       <h3>Pet Care &amp; Medication Tracker App <span class="price">· $5.99</span></h3>
@@ -92,7 +92,7 @@
     </div>
   </div>
 
-  <div class="card">
+  <div class="card" data-category="printables">
     <img src="printable-med-log.jpg" alt="Pet Medication Log printable">
     <div class="card-body">
       <h3>Pet Medication Log — Printable <span class="price">· $7.99</span></h3>
@@ -101,7 +101,7 @@
     </div>
   </div>
 
-  <div class="card">
+  <div class="card" data-category="apps">
     <img src="app-pet-sitter.jpg" alt="Pet Sitter App">
     <div class="card-body">
       <h3>Pet Sitter App <span class="price">· $17.99</span></h3>
@@ -110,7 +110,7 @@
     </div>
   </div>
 
-  <div class="card">
+  <div class="card" data-category="apps">
     <img src="app-cat-care.jpg" alt="Cat Care App">
     <div class="card-body">
       <h3>Cat Care App <span class="price">· $9.99</span></h3>
@@ -119,7 +119,7 @@
     </div>
   </div>
 
-  <div class="card">
+  <div class="card" data-category="printables">
     <img src="printable-binder.jpg" alt="Pet Care Binder printable">
     <div class="card-body">
       <h3>Pet Care Binder — Printable <span class="price">· $12.99</span></h3>
@@ -128,7 +128,7 @@
     </div>
   </div>
 
-  <div class="card">
+  <div class="card" data-category="printables">
     <img src="printable-health-record.jpg" alt="Pet Health Record Book printable">
     <div class="card-body">
       <h3>Pet Health Record Book — Printable <span class="price">· $8.99</span></h3>
@@ -137,7 +137,7 @@
     </div>
   </div>
 
-  <div class="card">
+  <div class="card" data-category="printables">
     <img src="printable-vaccination.jpg" alt="Dog Vaccination Record printable">
     <div class="card-body">
       <h3>Dog Vaccination Record — Printable <span class="price">· $5.99</span></h3>
@@ -148,7 +148,7 @@
 
   <h2>Books by Muzammil Shah</h2>
 
-  <div class="card book">
+  <div class="card book" data-category="books">
     <img src="book-diabetic.jpg" alt="The Diabetic Pet Care Guide book cover">
     <div class="card-body">
       <h3>The Diabetic Pet Care Guide</h3>
@@ -160,7 +160,7 @@
     </div>
   </div>
 
-  <div class="card book">
+  <div class="card book" data-category="books">
     <img src="book-kidney.jpg" alt="Kidney Care for Senior Cats book cover">
     <div class="card-body">
       <h3>Kidney Care for Senior Cats</h3>
@@ -172,7 +172,7 @@
     </div>
   </div>
 
-  <div class="card book">
+  <div class="card book" data-category="books">
     <img src="book-senior-dog.jpg" alt="Senior Dog Care book cover">
     <div class="card-body">
       <h3>Senior Dog Care</h3>
@@ -184,7 +184,7 @@
     </div>
   </div>
 
-  <div class="card book">
+  <div class="card book" data-category="books">
     <img src="printable-med-log.jpg" alt="Pet Medication Log Book">
     <div class="card-body">
       <h3>Pet Medication Log Book</h3>
@@ -193,7 +193,7 @@
     </div>
   </div>
 
-  <div class="card book">
+  <div class="card book" data-category="books">
     <img src="book-insurance.jpg" alt="Pet Insurance and Medical Records Log Book cover">
     <div class="card-body">
       <h3>Pet Insurance &amp; Medical Records Log Book</h3>
@@ -202,11 +202,11 @@
     </div>
   </div>
 
-  <footer>
+  </div><footer>
     <p class="sig">HarborNestDigital · Tend &amp; Tail Pet Care Range</p>
     <p>Instant downloads · Printables, apps &amp; books for calmer pet care</p>
   </footer>
 
 </div>
-</body>
+<script>function filterCat(cat,btn){document.querySelectorAll('.card').forEach(function(c){c.style.display=(cat==='all'||c.dataset.category===cat)?'':'none';});document.querySelectorAll('h2').forEach(function(h){h.style.display=cat==='all'?'':'none';});document.querySelectorAll('.tab').forEach(function(b){b.classList.toggle('active',b.getAttribute('onclick').indexOf("'"+cat+"'")>-1);});var s=document.querySelector('.cat-select');if(s)s.value=cat;}</script></body>
 </html>
