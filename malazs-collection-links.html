@@ -34,6 +34,7 @@
     <button class="tab" onclick="showTab('women', this)">Women's Clothing</button>
     <button class="tab" onclick="showTab('makeup', this)">Makeup &amp; Beauty</button>
     <button class="tab" onclick="showTab('skincare', this)">Skincare</button>
+    <button class="tab" onclick="showTab('pet', this)">Pet Picks</button>
   </div>
 
   <div id="kids" class="panel active">
@@ -50,6 +51,10 @@
 
   <div id="skincare" class="panel">
     <p class="hint">Skincare picks, new items land here automatically</p>
+  </div>
+
+  <div id="pet" class="panel">
+    <p class="hint">Pet care picks for dogs and cats, new items land here automatically</p>
   </div>
 
   <p class="foot">As an Amazon Associate I earn from qualifying purchases. #ad #affiliate<br>Malaz's Collection</p>
@@ -150,6 +155,7 @@ function loadTab(sheetName, panelFor) {
 
 loadTab('Kids Products', function () { return 'kids'; });
 loadTab('Women Products', womenPanelFor);
+loadTab('Pet Products', function () { return 'pet'; });
 </script>
 </body>
 </html>
